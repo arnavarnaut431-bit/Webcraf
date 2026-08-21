@@ -1,0 +1,152 @@
+{
+  "project_leads": [
+    {
+      "id": 1787225541982,
+      "name": "8987132361",
+      "whatsapp": "8987132361",
+      "businessName": "बनबपभठढ",
+      "websiteType": "Business Website",
+      "createdAt": "20/8/2026, 5:02:21 pm"
+    },
+    {
+      "id": 1787145189993,
+      "name": "Donald trump",
+      "whatsapp": "8987132361",
+      "businessName": "Satya",
+      "websiteType": "Landing Page",
+      "createdAt": "19/8/2026, 6:43:09 pm"
+    },
+    {
+      "id": 1787143871403,
+      "name": "Ueururu",
+      "whatsapp": "6204080886",
+      "businessName": "Udutjtjtj",
+      "websiteType": "E-commerce Store",
+      "createdAt": "19/8/2026, 6:21:11 pm"
+    },
+    {
+      "id": 1787143806887,
+      "name": "12345",
+      "whatsapp": "7261007525",
+      "businessName": "Satya",
+      "websiteType": "Landing Page",
+      "createdAt": "19/8/2026, 6:20:06 pm"
+    },
+    {
+      "id": 1787143733922,
+      "name": "Satish yadav",
+      "whatsapp": "6204080886",
+      "businessName": "Shudueur",
+      "websiteType": "Business Website",
+      "createdAt": "19/8/2026, 6:18:53 pm"
+    },
+    {
+      "id": 1787143683246,
+      "name": "Satish kumari",
+      "whatsapp": "9955583924",
+      "businessName": "Bigha",
+      "websiteType": "Blog",
+      "createdAt": "19/8/2026, 6:18:03 pm"
+    },
+    {
+      "id": 1786971738005,
+      "name": "Satish",
+      "whatsapp": "8987132361",
+      "businessName": "Satish kumar",
+      "websiteType": "Business Website",
+      "createdAt": "17/8/2026, 6:32:18 pm"
+    },
+    {
+      "id": 1786885297032,
+      "name": "Satish kumae",
+      "whatsapp": "8987132361",
+      "businessName": "Store",
+      "websiteType": "E-commerce Store",
+      "createdAt": "16/8/2026, 6:31:37 pm"
+    },
+    {
+      "id": 1786885072007,
+      "name": "Satish kumar",
+      "whatsapp": "8987132361",
+      "businessName": "Sahshsheh",
+      "websiteType": "Landing Page",
+      "createdAt": "16/8/2026, 6:27:52 pm"
+    },
+    {
+      "id": 1786884995921,
+      "name": "Satish yadav",
+      "whatsapp": "8987132361",
+      "businessName": "Sjjdjdjjdj",
+      "websiteType": "E-commerce Store",
+      "createdAt": "16/8/2026, 6:26:35 pm"
+    },
+    {
+      "id": 1786883585579,
+      "name": "Satish kumae",
+      "whatsapp": "8987132361",
+      "businessName": "Store",
+      "websiteType": "Business Website",
+      "createdAt": "16/8/2026, 6:03:05 pm"
+    },
+    {
+      "id": 1786883474488,
+      "name": "Satish kumar",
+      "whatsapp": "8987132361",
+      "businessName": "Store",
+      "websiteType": "E-commerce Store",
+      "createdAt": "16/8/2026, 6:01:14 pm"
+    },
+    {
+      "id": 1786882639614,
+      "name": "Satish kumar",
+      "whatsapp": "8987132361",
+      "businessName": "E commerce",
+      "websiteType": "Business Website",
+      "createdAt": "16/8/2026, 5:47:19 pm"
+    }
+  ],
+  "contact_messages": [
+    {
+      "id": 1787145675215,
+      "name": "Satish",
+      "contactInfo": "788iinbj",
+      "message": "Uuuij",
+      "createdAt": "19/8/2026, 6:51:15 pm"
+    },
+    {
+      "id": 1787145565592,
+      "name": "Es larki ko tum kitna rating do ge",
+      "contactInfo": "9955583924-1@nyes",
+      "message": "<!DOCTYPE html>\n<html lang=\"hi\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Podar International School, Samastipur | #1 School in Samastipur</title>\n  <link href=\"https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap\" rel=\"stylesheet\" />\n  <style>\n    :root {\n      --primary: #8b0000;\n      --secondary: #d4af37;\n      --dark: #1a1a1a;\n      --light: #f8f9fa;\n      --white: #ffffff;\n    }\n    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }\n    body { background-color: var(--light); color: var(--dark); line-height: 1.6; }\n    \n    /* Top Bar & Navigation */\n    .top-bar { background: var(--dark); color: #ccc; padding: 6px 5%; font-size: 13px; display: flex; justify-content: space-between; }\n    .top-bar a { color: var(--secondary); text-decoration: none; }\n    header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }\n    .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; max-width: 1200px; margin: auto; }\n    .logo-area h1 { font-size: 20px; color: var(--primary); font-weight: 700; }\n    .logo-area span { font-size: 12px; color: #666; display: block; }\n    nav ul { display: flex; list-style: none; gap: 20px; }\n    nav a { text-decoration: none; color: var(--dark); font-weight: 600; transition: 0.3s; font-size: 15px; }\n    nav a:hover { color: var(--primary); }\n\n    /* Hero Section */\n    .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center; color: var(--white); text-align: center; padding: 90px 20px; }\n    .hero h2 { font-size: 38px; color: var(--secondary); margin-bottom: 10px; }\n    .hero p { font-size: 18px; max-width: 750px; margin: 0 auto 25px; }\n    .badge { background: var(--secondary); color: var(--dark); padding: 5px 12px; border-radius: 20px; font-weight: 600; font-size: 14px; display: inline-block; margin-bottom: 15px; }\n    .btn { padding: 10px 24px; background: var(--primary); color: var(--white); text-decoration: none; border-radius: 5px; font-weight: 600; transition: 0.3s; display: inline-block; }\n    .btn:hover { background: #600000; }\n\n    /* Sections */\n    .container { max-width: 1100px; margin: auto; padding: 50px 20px; }\n    .section-title { text-align: center; color: var(--primary); margin-bottom: 30px; font-size: 28px; position: relative; }\n    .section-title::after { content: ''; display: block; width: 60px; height: 3px; background: var(--secondary); margin: 8px auto 0; }\n\n    /* Cards & Grids */\n    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }\n    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; }\n    .card { background: var(--white); padding: 25px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-top: 4px solid var(--primary); }\n    .card h3 { margin-bottom: 10px; color: var(--primary); }\n    .stat-box { background: var(--white); padding: 20px; text-align: center; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }\n    .stat-box strong { font-size: 24px; color: var(--primary); display: block; }\n\n    /* Tables */\n    table { width: 100%; border-collapse: collapse; background: var(--white); margin-top: 15px; }\n    table th, table td { padding: 12px 15px; border: 1px solid #ddd; text-align: left; }\n    table th { background: var(--primary); color: var(--white); }\n\n    /* Footer */\n    footer { background: var(--dark); color: #aaa; padding: 40px 20px 20px; font-size: 14px; }\n    .footer-container { max-width: 1100px; margin: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }\n    .footer-container h4 { color: var(--secondary); margin-bottom: 15px; }\n    .footer-container p, .footer-container li { margin-bottom: 8px; }\n    .footer-container ul { list-style: none; }\n    .footer-container a { color: #ccc; text-decoration: none; }\n    .bottom-bar { text-align: center; margin-top: 30px; border-top: 1px solid #333; padding-top: 15px; font-size: 12px; }\n\n    @media(max-width: 768px) {\n      .nav-container { flex-direction: column; gap: 10px; }\n      nav ul { flex-wrap: wrap; justify-content: center; }\n    }\n  </style>\n</head>\n<body>\n\n  <div class=\"top-bar\">\n    <div>CBSE Affiliation No: 330767 | School Code: 10190109004</div>\n    <div>Call: +91 6366437882 | admissions@podar.org</div>\n  </div>\n\n  <header>\n    <div class=\"nav-container\">\n      <div class=\"logo-area\">\n        <h1>PODAR INTERNATIONAL SCHOOL</h1>\n        <span>SAMASTIPUR, BIHAR (Estd. 2015)</span>\n      </div>\n      <nav>\n        <ul>\n          <li><a href=\"#about\">About</a></li>\n          <li><a href=\"#academics\">Academics</a></li>\n          <li><a href=\"#infrastructure\">Campus</a></li>\n          <li><a href=\"#admissions\">Admissions</a></li>\n          <li><a href=\"#contact\">Contact</a></li>\n        </ul>\n      </nav>\n    </div>\n  </header>\n\n  <section class=\"hero\">\n    <span class=\"badge\">Ranked #1 School in Samastipur (EducationWorld 2025)</span>\n    <h2>Excellence in Education Since 1927</h2>\n    <p>Empowering minds with the \"Explore, Experience, and Implement\" pedagogy under CBSE curriculum.</p>\n    <a href=\"#admissions\" class=\"btn\">Apply For Admission</a>\n  </section>\n\n  <section class=\"container\" id=\"about\">\n    <h2 class=\"section-title\">About Our Institution</h2>\n    <p style=\"text-align: center; max-width: 800px; margin: 0 auto 30px;\">\n      Managed by the Podar Education and Sports Trust, our roots trace back to 1927 under the pioneering leadership of Mahatma Gandhi as the first Trust President. We offer a progressive, co-educational learning environment up to Secondary Level (Class 10).\n    </p>\n    <div class=\"grid-4\">\n      <div class=\"stat-box\"><strong>13,378 m²</strong>Campus Area</div>\n      <div class=\"stat-box\"><strong>40+</strong>Digital Classrooms</div>\n      <div class=\"stat-box\"><strong>1,600+</strong>Enrolled Students</div>\n      <div class=\"stat-box\"><strong>1:1.5</strong>Faculty-Student Ratio</div>\n    </div>\n  </section>\n\n  <section class=\"container\" style=\"background:#edf2f7; border-radius:8px;\" id=\"academics\">\n    <h2 class=\"section-title\">Academic Philosophy</h2>\n    <div class=\"grid-3\">\n      <div class=\"card\">\n        <h3>Explore</h3>\n        <p>Igniting sensory and experiential curiosity in early stages through active exploration, practical exercises, and modern play methods.</p>\n      </div>\n      <div class=\"card\">\n        <h3>Experience</h3>\n        <p>Rooted in John Dewey’s project-based and Jean Piaget’s cognitive models to anchor solid core conceptual understanding.</p>\n      </div>\n      <div class=\"card\">\n        <h3>Implement</h3>\n        <p>Applying structured academic knowledge toward solving practical real-world problems and building creative problem-solving skills.</p>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"container\" id=\"infrastructure\">\n    <h2 class=\"section-title\">Campus & Facilities</h2>\n    <div class=\"grid-3\">\n      <div class=\"card\">\n        <h3>Smart Infrastructure</h3>\n        <p>40 well-equipped digital classrooms with integrated interactive media and learning modules designed by Podar Innovation Center (PIC).</p>\n      </div>\n      <div class=\"card\">\n        <h3>STEM & IT Labs</h3>\n        <p>3 dedicated science laboratories (Physics, Chemistry, Biology) and a state-of-the-art computer lab powered by 24 modern workstations.</p>\n      </div>\n      <div class=\"card\">\n        <h3>Safety & Sports</h3>\n        <p>24x7 CCTV coverage, comprehensive fire-safety systems, in-house medical center, GPS-enabled buses, and a vast 4,480 m² sports ground.</p>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"container\" id=\"admissions\">\n    <h2 class=\"section-title\">Admissions & Documentation</h2>\n    <p style=\"text-align: center; margin-bottom: 20px;\">Admissions are transparent and processed strictly on a first-come, first-served basis via LoopLearning portal.</p>\n    \n    <table>\n      <thead>\n        <tr>\n          <th>Required Document</th>\n          <th>Particulars & Eligibility</th>\n        </tr>\n      </thead>\n      <tbody>\n        <tr><td>Birth Certificate</td><td>Self-attested copy for age verification</td></tr>\n        <tr><td>Identity Proof</td><td>Valid ID/PAN Proof of Parent/Guardian</td></tr>\n        <tr><td>Transfer Certificate (TC) & Report Card</td><td>Required from previous school for Class 2 and above</td></tr>\n        <tr><td>UDISE Number</td><td>Previous school transfer registry code</td></tr>\n        <tr><td>Photographs</td><td>3 recent passport-sized photographs</td></tr>\n      </tbody>\n    </table>\n  </section>\n\n  <footer id=\"contact\">\n    <div class=\"footer-container\">\n      <div>\n        <h4>Podar International School</h4>\n        <p>Behind ACC Cement Warehouse, Tajpur Road, Shambhupatti, Samastipur, Bihar - 848129</p>\n        <p><strong>Principal:</strong> Mr. Akhwari Neil Kishore Sinha (A.N.K. Sinha)</p>\n      </div>\n      <div>\n        <h4>Direct Inquiries</h4>\n        <ul>\n          <li>Phone: +91 6366437882 / +91 7247271212</li>\n          <li>Admin Cell: +91 8097538497 / +91 7208963630</li>\n          <li>Email: <a href=\"mailto:admissions@podar.org\">admissions@podar.org</a></li>\n          <li>Portal: <a href=\"https://www.podareducation.org/school/samastipur\" target=\"_blank\">podareducation.org</a></li>\n        </ul>\n      </div>\n      <div>\n        <h4>Accreditation</h4>\n        <p>Affiliated to Central Board of Secondary Education (CBSE), New Delhi.</p>\n        <p>Co-Ed English Medium Day School with Remedial & Co-curricular Programs.</p>\n      </div>\n    </div>\n    <div class=\"bottom-bar\">\n      &copy; 2026 Podar International School, Samastipur. All Rights Reserved.\n    </div>\n  </footer>\n\n</body>\n</html>\n<!DOCTYPE html>\n<html lang=\"hi\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Podar International School, Samastipur | #1 School in Samastipur</title>\n  <link href=\"https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap\" rel=\"stylesheet\" />\n  <style>\n    :root {\n      --primary: #8b0000;\n      --secondary: #d4af37;\n      --dark: #1a1a1a;\n      --light: #f8f9fa;\n      --white: #ffffff;\n    }\n    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }\n    body { background-color: var(--light); color: var(--dark); line-height: 1.6; }\n    \n    /* Top Bar & Navigation */\n    .top-bar { background: var(--dark); color: #ccc; padding: 6px 5%; font-size: 13px; display: flex; justify-content: space-between; }\n    .top-bar a { color: var(--secondary); text-decoration: none; }\n    header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }\n    .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; max-width: 1200px; margin: auto; }\n    .logo-area h1 { font-size: 20px; color: var(--primary); font-weight: 700; }\n    .logo-area span { font-size: 12px; color: #666; display: block; }\n    nav ul { display: flex; list-style: none; gap: 20px; }\n    nav a { text-decoration: none; color: var(--dark); font-weight: 600; transition: 0.3s; font-size: 15px; }\n    nav a:hover { color: var(--primary); }\n\n    /* Hero Section */\n    .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center; color: var(--white); text-align: center; padding: 90px 20px; }\n    .hero h2 { font-size: 38px; color: var(--secondary); margin-bottom: 10px; }\n    .hero p { font-size: 18px; max-width: 750px; margin: 0 auto 25px; }\n    .badge { background: var(--secondary); color: var(--dark); padding: 5px 12px; border-radius: 20px; font-weight: 600; font-size: 14px; display: inline-block; margin-bottom: 15px; }\n    .btn { padding: 10px 24px; background: var(--primary); color: var(--white); text-decoration: none; border-radius: 5px; font-weight: 600; transition: 0.3s; display: inline-block; }\n    .btn:hover { background: #600000; }\n\n    /* Sections */\n    .container { max-width: 1100px; margin: auto; padding: 50px 20px; }\n    .section-title { text-align: center; color: var(--primary); margin-bottom: 30px; font-size: 28px; position: relative; }\n    .section-title::after { content: ''; display: block; width: 60px; height: 3px; background: var(--secondary); margin: 8px auto 0; }\n\n    /* Cards & Grids */\n    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }\n    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; }\n    .card { background: var(--white); padding: 25px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-top: 4px solid var(--primary); }\n    .card h3 { margin-bottom: 10px; color: var(--primary); }\n    .stat-box { background: var(--white); padding: 20px; text-align: center; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }\n    .stat-box strong { font-size: 24px; color: var(--primary); display: block; }\n\n    /* Tables */\n    table { width: 100%; border-collapse: collapse; background: var(--white); margin-top: 15px; }\n    table th, table td { padding: 12px 15px; border: 1px solid #ddd; text-align: left; }\n    table th { background: var(--primary); color: var(--white); }\n\n    /* Footer */\n    footer { background: var(--dark); color: #aaa; padding: 40px 20px 20px; font-size: 14px; }\n    .footer-container { max-width: 1100px; margin: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }\n    .footer-container h4 { color: var(--secondary); margin-bottom: 15px; }\n    .footer-container p, .footer-container li { margin-bottom: 8px; }\n    .footer-container ul { list-style: none; }\n    .footer-container a { color: #ccc; text-decoration: none; }\n    .bottom-bar { text-align: center; margin-top: 30px; border-top: 1px solid #333; padding-top: 15px; font-size: 12px; }\n\n    @media(max-width: 768px) {\n      .nav-container { flex-direction: column; gap: 10px; }\n      nav ul { flex-wrap: wrap; justify-content: center; }\n    }\n  </style>\n</head>\n<body>\n\n  <div class=\"top-bar\">\n    <div>CBSE Affiliation No: 330767 | School Code: 10190109004</div>\n    <div>Call: +91 6366437882 | admissions@podar.org</div>\n  </div>\n\n  <header>\n    <div class=\"nav-container\">\n      <div class=\"logo-area\">\n        <h1>PODAR INTERNATIONAL SCHOOL</h1>\n        <span>SAMASTIPUR, BIHAR (Estd. 2015)</span>\n      </div>\n      <nav>\n        <ul>\n          <li><a href=\"#about\">About</a></li>\n          <li><a href=\"#academics\">Academics</a></li>\n          <li><a href=\"#infrastructure\">Campus</a></li>\n          <li><a href=\"#admissions\">Admissions</a></li>\n          <li><a href=\"#contact\">Contact</a></li>\n        </ul>\n      </nav>\n    </div>\n  </header>\n\n  <section class=\"hero\">\n    <span class=\"badge\">Ranked #1 School in Samastipur (EducationWorld 2025)</span>\n    <h2>Excellence in Education Since 1927</h2>\n    <p>Empowering minds with the \"Explore, Experience, and Implement\" pedagogy under CBSE curriculum.</p>\n    <a href=\"#admissions\" class=\"btn\">Apply For Admission</a>\n  </section>\n\n  <section class=\"container\" id=\"about\">\n    <h2 class=\"section-title\">About Our Institution</h2>\n    <p style=\"text-align: center; max-width: 800px; margin: 0 auto 30px;\">\n      Managed by the Podar Education and Sports Trust, our roots trace back to 1927 under the pioneering leadership of Mahatma Gandhi as the first Trust President. We offer a progressive, co-educational learning environment up to Secondary Level (Class 10).\n    </p>\n    <div class=\"grid-4\">\n      <div class=\"stat-box\"><strong>13,378 m²</strong>Campus Area</div>\n      <div class=\"stat-box\"><strong>40+</strong>Digital Classrooms</div>\n      <div class=\"stat-box\"><strong>1,600+</strong>Enrolled Students</div>\n      <div class=\"stat-box\"><strong>1:1.5</strong>Faculty-Student Ratio</div>\n    </div>\n  </section>\n\n  <section class=\"container\" style=\"background:#edf2f7; border-radius:8px;\" id=\"academics\">\n    <h2 class=\"section-title\">Academic Philosophy</h2>\n    <div class=\"grid-3\">\n      <div class=\"card\">\n        <h3>Explore</h3>\n        <p>Igniting sensory and experiential curiosity in early stages through active exploration, practical exercises, and modern play methods.</p>\n      </div>\n      <div class=\"card\">\n        <h3>Experience</h3>\n        <p>Rooted in John Dewey’s project-based and Jean Piaget’s cognitive models to anchor solid core conceptual understanding.</p>\n      </div>\n      <div class=\"card\">\n        <h3>Implement</h3>\n        <p>Applying structured academic knowledge toward solving practical real-world problems and building creative problem-solving skills.</p>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"container\" id=\"infrastructure\">\n    <h2 class=\"section-title\">Campus & Facilities</h2>\n    <div class=\"grid-3\">\n      <div class=\"card\">\n        <h3>Smart Infrastructure</h3>\n        <p>40 well-equipped digital classrooms with integrated interactive media and learning modules designed by Podar Innovation Center (PIC).</p>\n      </div>\n      <div class=\"card\">\n        <h3>STEM & IT Labs</h3>\n        <p>3 dedicated science laboratories (Physics, Chemistry, Biology) and a state-of-the-art computer lab powered by 24 modern workstations.</p>\n      </div>\n      <div class=\"card\">\n        <h3>Safety & Sports</h3>\n        <p>24x7 CCTV coverage, comprehensive fire-safety systems, in-house medical center, GPS-enabled buses, and a vast 4,480 m² sports ground.</p>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"container\" id=\"admissions\">\n    <h2 class=\"section-title\">Admissions & Documentation</h2>\n    <p style=\"text-align: center; margin-bottom: 20px;\">Admissions are transparent and processed strictly on a first-come, first-served basis via LoopLearning portal.</p>\n    \n    <table>\n      <thead>\n        <tr>\n          <th>Required Document</th>\n          <th>Particulars & Eligibility</th>\n        </tr>\n      </thead>\n      <tbody>\n        <tr><td>Birth Certificate</td><td>Self-attested copy for age verification</td></tr>\n        <tr><td>Identity Proof</td><td>Valid ID/PAN Proof of Parent/Guardian</td></tr>\n        <tr><td>Transfer Certificate (TC) & Report Card</td><td>Required from previous school for Class 2 and above</td></tr>\n        <tr><td>UDISE Number</td><td>Previous school transfer registry code</td></tr>\n        <tr><td>Photographs</td><td>3 recent passport-sized photographs</td></tr>\n      </tbody>\n    </table>\n  </section>\n\n  <footer id=\"contact\">\n    <div class=\"footer-container\">\n      <div>\n        <h4>Podar International School</h4>\n        <p>Behind ACC Cement Warehouse, Tajpur Road, Shambhupatti, Samastipur, Bihar - 848129</p>\n        <p><strong>Principal:</strong> Mr. Akhwari Neil Kishore Sinha (A.N.K. Sinha)</p>\n      </div>\n      <div>\n        <h4>Direct Inquiries</h4>\n        <ul>\n          <li>Phone: +91 6366437882 / +91 7247271212</li>\n          <li>Admin Cell: +91 8097538497 / +91 7208963630</li>\n          <li>Email: <a href=\"mailto:admissions@podar.org\">admissions@podar.org</a></li>\n          <li>Portal: <a href=\"https://www.podareducation.org/school/samastipur\" target=\"_blank\">podareducation.org</a></li>\n        </ul>\n      </div>\n      <div>\n        <h4>Accreditation</h4>\n        <p>Affiliated to Central Board of Secondary Education (CBSE), New Delhi.</p>\n        <p>Co-Ed English Medium Day School with Remedial & Co-curricular Programs.</p>\n      </div>\n    </div>\n    <div class=\"bottom-bar\">\n      &copy; 2026 Podar International School, Samastipur. All Rights Reserved.\n    </div>\n  </footer>\n\n</body>\n</html>",
+      "createdAt": "19/8/2026, 6:49:25 pm"
+    },
+    {
+      "id": 1787145444831,
+      "name": "Ejjrjrj",
+      "contactInfo": "8283",
+      "message": "Dnndndn",
+      "createdAt": "19/8/2026, 6:47:24 pm"
+    },
+    {
+      "id": 1787145401836,
+      "name": "Y",
+      "contactInfo": "Arnav124@gmail.com",
+      "message": "Ndnfnr",
+      "createdAt": "19/8/2026, 6:46:41 pm"
+    },
+    {
+      "id": 1787145358754,
+      "name": "Shheuruur",
+      "contactInfo": "2781247756",
+      "message": "Wo",
+      "createdAt": "19/8/2026, 6:45:58 pm"
+    },
+    {
+      "id": 1787144018265,
+      "name": "Satish",
+      "contactInfo": "8987132361",
+      "message": "How are you",
+      "createdAt": "19/8/2026, 6:23:38 pm"
+    }
+  ]
+}

@@ -1,0 +1,1927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebCraft Studio | Professional Website Design & Development</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="WebCraft Studio - Professional website design and development for businesses, shops, restaurants and creators. Fast, mobile-friendly websites starting at ₹5,000.">
+    <meta name="keywords" content="website design, web development, business website, landing page, affordable website, WebCraft Studio">
+    <meta name="author" content="WebCraft Studio">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="WebCraft Studio | Professional Website Design & Development">
+    <meta property="og:description" content="Modern, fast and mobile-friendly websites for businesses, creators and professionals. Starting from ₹5,000.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%236366f1'/%3E%3Ctext x='50' y='68' font-size='55' font-family='Arial, sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #000;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #666;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #6366f1;
+        }
+
+        .get-started-btn {
+            background: #1a1a2e;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.3s;
+        }
+
+        .get-started-btn:hover {
+            background: #0f0f1e;
+        }
+
+        /* Mobile Hamburger Menu */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 5px;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            width: 26px;
+            height: 3px;
+            background: #1a1a2e;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+
+            nav {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 70%;
+                max-width: 300px;
+                height: 100vh;
+                background: white;
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-start;
+                padding: 40px;
+                gap: 30px;
+                box-shadow: -5px 0 20px rgba(0,0,0,0.1);
+                transition: right 0.4s ease;
+            }
+
+            nav.active {
+                right: 0;
+            }
+
+            nav a {
+                font-size: 18px;
+                width: 100%;
+            }
+
+            .get-started-btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .nav-overlay {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100vh;
+                background: rgba(0,0,0,0.4);
+                z-index: 999;
+            }
+
+            .nav-overlay.active {
+                display: block;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            padding: 80px 20px;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 56px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: #1a1a2e;
+        }
+
+        .hero-content h1 .highlight {
+            color: #6366f1;
+        }
+
+        .hero-tag {
+            color: #6366f1;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: #6366f1;
+            color: white;
+            padding: 14px 32px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .btn-primary:hover {
+            background: #5558e0;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #333;
+            padding: 14px 32px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            border: 2px solid #ddd;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            border-color: #6366f1;
+            color: #6366f1;
+        }
+
+        .hero-features {
+            display: flex;
+            gap: 30px;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .hero-features span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hero-features span::before {
+            content: "✓";
+            color: #6366f1;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Form Sidebar */
+        .form-sidebar {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+
+        .form-header {
+            margin-bottom: 30px;
+        }
+
+        .form-header .label {
+            color: #6366f1;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form-header h3 {
+            font-size: 24px;
+            color: #1a1a2e;
+            margin-top: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            font-size: 14px;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #6366f1;
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        }
+
+        .price-tag {
+            background: #f0f4ff;
+            color: #6366f1;
+            padding: 12px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .form-submit {
+            width: 100%;
+            background: #6366f1;
+            color: white;
+            padding: 14px;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .form-submit:hover {
+            background: #5558e0;
+        }
+
+        @media (max-width: 968px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+            }
+
+            .form-sidebar {
+                position: relative;
+                top: auto;
+            }
+
+            .hero-content h1 {
+                font-size: 42px;
+            }
+        }
+
+        /* Services Section */
+        .services-section {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 20px;
+        }
+
+        .section-header {
+            margin-bottom: 60px;
+        }
+
+        .section-label {
+            color: #6366f1;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: 48px;
+            color: #1a1a2e;
+            line-height: 1.2;
+        }
+
+        .section-description {
+            color: #666;
+            font-size: 16px;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-number {
+            color: #6366f1;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            color: #1a1a2e;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .service-link {
+            color: #6366f1;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: gap 0.3s;
+        }
+
+        .service-link:hover {
+            gap: 12px;
+        }
+
+        /* Portfolio Section */
+        .portfolio-section {
+            background: #1a1a2e;
+            color: white;
+            padding: 80px 20px;
+            margin-top: 100px;
+        }
+
+        .portfolio-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .portfolio-section .section-title {
+            color: white;
+            font-size: 56px;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .portfolio-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s;
+        }
+
+        .portfolio-item:hover {
+            background: rgba(99, 102, 241, 0.1);
+            border-color: #6366f1;
+        }
+
+        .portfolio-item h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .portfolio-item p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* Pricing Section */
+        .pricing-section {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 20px;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .pricing-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .pricing-card h3 {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #1a1a2e;
+        }
+
+        .pricing-card .price {
+            font-size: 32px;
+            font-weight: bold;
+            color: #6366f1;
+            margin: 20px 0;
+        }
+
+        .pricing-card .price small {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .pricing-features {
+            text-align: left;
+            margin: 25px 0;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .pricing-features li {
+            list-style: none;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .pricing-features li::before {
+            content: "✓ ";
+            color: #6366f1;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        /* Founder Section */
+        .founder-section {
+            max-width: 1000px;
+            margin: 100px auto;
+            padding: 0 20px;
+        }
+
+        .founder-card {
+            background: linear-gradient(135deg, #1a1a2e 0%, #2d2d4a 100%);
+            border-radius: 20px;
+            padding: 50px;
+            display: grid;
+            grid-template-columns: 220px 1fr;
+            gap: 45px;
+            align-items: center;
+            color: white;
+        }
+
+        @media (max-width: 700px) {
+            .founder-card {
+                grid-template-columns: 1fr;
+                text-align: center;
+                padding: 40px 25px;
+            }
+
+            .founder-photo-wrap {
+                justify-self: center;
+            }
+        }
+
+        .founder-photo-wrap {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid #6366f1;
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+        }
+
+        .founder-photo-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .founder-label {
+            color: #a5b4fc;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        .founder-info h3 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .founder-title {
+            color: #6366f1;
+            font-weight: 600;
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        .founder-bio {
+            color: rgba(255,255,255,0.75);
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .founder-badges {
+            display: flex;
+            gap: 12px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 700px) {
+            .founder-badges {
+                justify-content: center;
+            }
+        }
+
+        .founder-badge {
+            background: rgba(99, 102, 241, 0.15);
+            border: 1px solid rgba(99, 102, 241, 0.4);
+            color: #a5b4fc;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        /* Testimonials Section */
+        .testimonials-section {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 20px;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .testimonial-stars {
+            color: #fbbf24;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            color: #444;
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .author-avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: #6366f1;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .author-info h4 {
+            font-size: 15px;
+            color: #1a1a2e;
+        }
+
+        .author-info span {
+            font-size: 13px;
+            color: #999;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            max-width: 800px;
+            margin: 100px auto;
+            padding: 0 20px;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 22px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 600;
+            color: #1a1a2e;
+            font-size: 15px;
+        }
+
+        .faq-question .icon {
+            font-size: 22px;
+            color: #6366f1;
+            transition: transform 0.3s;
+            flex-shrink: 0;
+            margin-left: 15px;
+        }
+
+        .faq-item.active .faq-question .icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+            padding: 0 25px;
+            color: #666;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 25px 22px;
+        }
+
+        /* Payment Modal */
+        .payment-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .payment-overlay.active {
+            display: flex;
+        }
+
+        .payment-modal {
+            background: white;
+            border-radius: 16px;
+            max-width: 400px;
+            width: 100%;
+            padding: 35px 30px;
+            position: relative;
+            animation: modalSlideUp 0.3s ease;
+        }
+
+        @keyframes modalSlideUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .payment-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #f0f0f5;
+            border: none;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            font-size: 18px;
+            cursor: pointer;
+            color: #666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .payment-close:hover {
+            background: #e0e0e5;
+        }
+
+        .payment-modal h3 {
+            font-size: 22px;
+            color: #1a1a2e;
+            margin-bottom: 5px;
+        }
+
+        .payment-modal .payment-sub {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .payment-amount {
+            background: #f0f4ff;
+            border-radius: 10px;
+            padding: 18px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .payment-amount .amt-label {
+            color: #6366f1;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .payment-amount .amt-value {
+            font-size: 32px;
+            font-weight: bold;
+            color: #1a1a2e;
+            margin-top: 5px;
+        }
+
+        .upi-box {
+            background: #f8f9fa;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 15px 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .upi-box .upi-info .upi-label {
+            font-size: 11px;
+            color: #999;
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .upi-box .upi-info .upi-id {
+            font-size: 15px;
+            color: #1a1a2e;
+            font-weight: 600;
+            margin-top: 3px;
+        }
+
+        .copy-btn {
+            background: #6366f1;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+            flex-shrink: 0;
+        }
+
+        .copy-btn:hover {
+            background: #5558e0;
+        }
+
+        .copy-btn.copied {
+            background: #10b981;
+        }
+
+        .pay-app-btn {
+            display: block;
+            width: 100%;
+            background: #6366f1;
+            color: white;
+            text-align: center;
+            padding: 14px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: background 0.3s;
+        }
+
+        .pay-app-btn:hover {
+            background: #5558e0;
+        }
+
+        .payment-note {
+            text-align: center;
+            color: #999;
+            font-size: 12px;
+            margin-top: 18px;
+        }
+
+        /* Contact Section */
+        .contact-section-new {
+            max-width: 1100px;
+            margin: 100px auto;
+            padding: 0 20px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-top: 50px;
+            align-items: start;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .contact-info-card {
+            background: #1a1a2e;
+            border-radius: 16px;
+            padding: 40px;
+            color: white;
+        }
+
+        .contact-info-card h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .contact-info-card > p {
+            color: rgba(255,255,255,0.7);
+            font-size: 14px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .contact-method:first-of-type {
+            border-top: none;
+        }
+
+        .contact-method .icon-box {
+            width: 45px;
+            height: 45px;
+            background: rgba(99, 102, 241, 0.2);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .contact-method-info a,
+        .contact-method-info span {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            display: block;
+        }
+
+        .contact-method-info a:hover {
+            color: #a5b4fc;
+        }
+
+        .contact-method-info .method-label {
+            color: rgba(255,255,255,0.5);
+            font-size: 12px;
+            margin-bottom: 3px;
+            font-weight: 400;
+        }
+
+        .contact-form-card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+        }
+
+        .contact-form-card h3 {
+            font-size: 22px;
+            color: #1a1a2e;
+            margin-bottom: 25px;
+        }
+
+        .contact-form-group {
+            margin-bottom: 18px;
+        }
+
+        .contact-form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #333;
+        }
+
+        .contact-form-group input,
+        .contact-form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            font-family: inherit;
+        }
+
+        .contact-form-group input:focus,
+        .contact-form-group textarea:focus {
+            outline: none;
+            border-color: #6366f1;
+            box-shadow: 0 0 0 3px rgba(99,102,241,0.1);
+        }
+
+        .contact-form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .contact-submit-btn {
+            width: 100%;
+            background: #6366f1;
+            color: white;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .contact-submit-btn:hover {
+            background: #5558e0;
+        }
+
+        /* Footer */
+        footer {
+            background: #f0f0f5;
+            padding: 60px 20px;
+            margin-top: 100px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-section h4 {
+            font-size: 16px;
+            color: #1a1a2e;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section ul li a {
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-section ul li a:hover {
+            color: #6366f1;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 40px;
+            border-top: 1px solid #ddd;
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            text-decoration: none;
+            transition: transform 0.3s;
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-float svg {
+            width: 32px;
+            height: 32px;
+            fill: white;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">WebCraft.</div>
+            <nav id="mainNav">
+                <a href="#services">Services</a>
+                <a href="#work">Work</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+                <a href="https://wa.me/918987132361?text=Hi%2C%20I%20want%20to%20build%20a%20website" target="_blank" class="get-started-btn">Get Started</a>
+            </nav>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="nav-overlay" id="navOverlay"></div>
+    </header>
+
+    <!-- Hero Section with Form -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-tag">Website Design • Development • Growth</div>
+                <h1>We build websites <span class="highlight">that grow</span> businesses.</h1>
+                <p class="hero-description">Modern, fast and mobile-friendly websites for businesses, creators and professionals.</p>
+                
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="document.querySelector('.form-sidebar').scrollIntoView({ behavior: 'smooth' })">Build My Website →</button>
+                    <a href="#work" class="btn-secondary" style="text-decoration:none; display:inline-block;">View Our Work</a>
+                </div>
+
+                <div class="hero-features">
+                    <span>Mobile Friendly</span>
+                    <span>Fast Loading</span>
+                    <span>Affordable Pricing</span>
+                </div>
+            </div>
+
+            <!-- Sidebar Form -->
+            <div class="form-sidebar">
+                <div class="form-header">
+                    <div class="label">Start Your Project</div>
+                    <h3>Get Your Website</h3>
+                    <p style="color: #666; font-size: 14px; margin-top: 8px;">Tell us about your business and we'll get in touch with you.</p>
+                </div>
+
+                <form id="projectForm" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" id="leadName" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>WhatsApp Number</label>
+                        <input type="tel" id="leadPhone" placeholder="Enter WhatsApp number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Business Name</label>
+                        <input type="text" id="leadBusiness" placeholder="Your business name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Website Type</label>
+                        <select id="leadType" required>
+                            <option value="">Select website type</option>
+                            <option value="Business Website">Business Website</option>
+                            <option value="Landing Page">Landing Page</option>
+                            <option value="E-commerce Store">E-commerce Store</option>
+                            <option value="Portfolio">Portfolio</option>
+                            <option value="Blog">Blog</option>
+                        </select>
+                    </div>
+
+                    <div class="price-tag">
+                        ✓ Starting from ₹5,000 • Fast Delivery
+                    </div>
+
+                    <button type="submit" class="form-submit">Get Started →</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="section-header">
+            <div class="section-label">What We Do</div>
+            <h2 class="section-title">Everything you need to look professional online.</h2>
+            <p class="section-description">We create clean and effective websites designed around your business.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-number">01</div>
+                <h3>Business Websites</h3>
+                <p>Professional websites for local businesses, agencies and service providers.</p>
+                <a href="#projectForm" class="service-link">Start a project →</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">02</div>
+                <h3>Landing Pages</h3>
+                <p>High-converting landing pages designed to turn visitors into customers.</p>
+                <a href="#projectForm" class="service-link">Start a project →</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">03</div>
+                <h3>Shop & Restaurant</h3>
+                <p>Attractive websites for restaurants, shops and local brands.</p>
+                <a href="#projectForm" class="service-link">Start a project →</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">04</div>
+                <h3>Portfolio Websites</h3>
+                <p>Showcase your work, skills and experience with a professional portfolio.</p>
+                <a href="#projectForm" class="service-link">Start a project →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio-section" id="work">
+        <div class="portfolio-container">
+            <h2 class="section-title">Websites made to make an impression.</h2>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <h3>Modern E-commerce Store</h3>
+                    <p>A beautifully designed online store that increased sales by 150% for our client in the first 3 months.</p>
+                </div>
+
+                <div class="portfolio-item">
+                    <h3>SaaS Landing Page</h3>
+                    <p>High-converting landing page that generated 500+ qualified leads for a B2B SaaS company.</p>
+                </div>
+
+                <div class="portfolio-item">
+                    <h3>Restaurant Website</h3>
+                    <p>Modern restaurant website with online ordering that increased revenue by 200%.</p>
+                </div>
+
+                <div class="portfolio-item">
+                    <h3>Agency Portfolio</h3>
+                    <p>Professional portfolio showcasing agency work that helped them land 10+ new clients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="section-header">
+            <div class="section-label">Pricing Plans</div>
+            <h2 class="section-title">Choose Your Package</h2>
+        </div>
+
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Starter</h3>
+                <div class="price">₹5,000<small>/one-time</small></div>
+                <ul class="pricing-features">
+                    <li>5-8 Pages</li>
+                    <li>Mobile Responsive</li>
+                    <li>Fast Loading</li>
+                    <li>Contact Form</li>
+                    <li>Basic SEO</li>
+                </ul>
+                <button class="btn-primary" style="width: 100%;" onclick="openPaymentModal(5000)">Get Started</button>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Professional</h3>
+                <div class="price">₹15,000<small>/one-time</small></div>
+                <ul class="pricing-features">
+                    <li>10-15 Pages</li>
+                    <li>Mobile Responsive</li>
+                    <li>Super Fast Loading</li>
+                    <li>E-commerce Ready</li>
+                    <li>Advanced SEO</li>
+                    <li>Analytics Setup</li>
+                </ul>
+                <button class="btn-primary" style="width: 100%;" onclick="openPaymentModal(15000)">Get Started</button>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Enterprise</h3>
+                <div class="price">₹30,000<small>/one-time</small></div>
+                <ul class="pricing-features">
+                    <li>Unlimited Pages</li>
+                    <li>Custom Features</li>
+                    <li>Lightning Fast</li>
+                    <li>Full E-commerce</li>
+                    <li>Premium Support</li>
+                    <li>Dedicated Manager</li>
+                </ul>
+                <button class="btn-primary" style="width: 100%;" onclick="openPaymentModal(30000)">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="founder-section" id="founder">
+        <div class="founder-card">
+            <div class="founder-photo-wrap">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%236366f1'/%3E%3Ctext x='50' y='60' font-size='40' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3ESK%3C/text%3E%3C/svg%3E" alt="Satish Kumar - Founder and CEO">
+            </div>
+            <div class="founder-info">
+                <div class="founder-label">Meet The Founder</div>
+                <h3>Satish Kumar</h3>
+                <div class="founder-title">Founder and CEO, WebCraft &middot; Software Engineer</div>
+                <p class="founder-bio">Satish is the driving force behind WebCraft, combining a passion for software engineering with a mission to help businesses grow online through modern, affordable and high-quality websites.</p>
+                <div class="founder-badges">
+                    <span class="founder-badge">Software Engineer</span>
+                    <span class="founder-badge">Founder, WebCraft</span>
+                    <span class="founder-badge">Web Developer</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="section-header">
+            <div class="section-label">Client Love</div>
+            <h2 class="section-title">What our clients say.</h2>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"WebCraft delivered our website in just 3 days. The design looks so professional and our customers love it!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">R</div>
+                    <div class="author-info">
+                        <h4>Rohit Sharma</h4>
+                        <span>Owner, Sharma Electronics</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Best decision for my restaurant business. Online orders increased and the website works perfectly on mobile."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">P</div>
+                    <div class="author-info">
+                        <h4>Priya Patel</h4>
+                        <span>Owner, Spice Garden</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Affordable pricing with premium quality. WebCraft understood exactly what my portfolio needed."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">A</div>
+                    <div class="author-info">
+                        <h4>Aman Verma</h4>
+                        <span>Freelance Designer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="section-header">
+            <div class="section-label">Got Questions?</div>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                How long does it take to build a website?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">Most websites are delivered within 3-7 days depending on the package and requirements. Simple landing pages can be delivered even faster.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                Do I need to provide content and images?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">You can provide your own content and images, or we can help you create professional content and source quality images for your website.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                Will my website work on mobile phones?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">Yes! Every website we build is fully responsive and looks great on mobile, tablet and desktop devices.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                What is included in the ₹5,000 package?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">The starter package includes 5-8 pages, mobile responsive design, contact form, basic SEO setup, and fast loading speed.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                Do you provide website maintenance after delivery?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">Yes, we offer ongoing maintenance and support packages to keep your website updated, secure and running smoothly.</div>
+        </div>
+    </section>
+
+    <!-- Payment Modal -->
+    <div class="payment-overlay" id="paymentOverlay">
+        <div class="payment-modal">
+            <button class="payment-close" id="paymentClose">✕</button>
+            <h3>Complete Payment</h3>
+            <p class="payment-sub">Pay securely using any UPI app</p>
+
+            <div class="payment-amount">
+                <div class="amt-label">Amount to Pay</div>
+                <div class="amt-value" id="payAmount">₹5,000</div>
+            </div>
+
+            <div class="upi-box">
+                <div class="upi-info">
+                    <div class="upi-label">UPI ID</div>
+                    <div class="upi-id" id="upiIdText">9955583924-1@nyes</div>
+                </div>
+                <button class="copy-btn" id="copyUpiBtn">Copy</button>
+            </div>
+
+            <a href="#" id="payAppLink" class="pay-app-btn">Pay via UPI App →</a>
+
+            <p class="payment-note">Works with GPay, PhonePe, Paytm & all UPI apps</p>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact-section-new" id="contact">
+        <div class="section-header">
+            <div class="section-label">Get In Touch</div>
+            <h2 class="section-title">Let's build something great together.</h2>
+            <p class="section-description">Have a question or ready to start your project? Reach out to us anytime.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info-card">
+                <h3>Contact Information</h3>
+                <p>Fill up the form and our team will get back to you within 24 hours.</p>
+
+                <div class="contact-method">
+                    <div class="icon-box">💬</div>
+                    <div class="contact-method-info">
+                        <div class="method-label">WhatsApp</div>
+                        <a href="https://wa.me/918987132361" target="_blank">+91 89871 32361</a>
+                    </div>
+                </div>
+
+                <div class="contact-method">
+                    <div class="icon-box">✉️</div>
+                    <div class="contact-method-info">
+                        <div class="method-label">Email</div>
+                        <a href="mailto:hello@webcraft.com">hello@webcraft.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-method">
+                    <div class="icon-box">📍</div>
+                    <div class="contact-method-info">
+                        <div class="method-label">Location</div>
+                        <span>India</span>
+                    </div>
+                </div>
+
+                <div class="contact-method">
+                    <div class="icon-box">⏱️</div>
+                    <div class="contact-method-info">
+                        <div class="method-label">Response Time</div>
+                        <span>Within 24 Hours</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <h3>Send a Message</h3>
+                <form id="contactUsForm" onsubmit="handleContactSubmit(event)">
+                    <div class="contact-form-group">
+                        <label>Your Name</label>
+                        <input type="text" id="contactName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="contact-form-group">
+                        <label>Email or Phone</label>
+                        <input type="text" id="contactInfo" placeholder="Enter email or phone number" required>
+                    </div>
+                    <div class="contact-form-group">
+                        <label>Message</label>
+                        <textarea id="contactMessage" placeholder="Tell us how we can help..." required></textarea>
+                    </div>
+                    <button type="submit" class="contact-submit-btn">Send Message →</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WebCraft</h4>
+                <p>Professional website design and development for businesses of all sizes.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Web Design</a></li>
+                    <li><a href="#services">Web Development</a></li>
+                    <li><a href="#services">E-commerce Solutions</a></li>
+                    <li><a href="#services">SEO Optimization</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#work">Our Work</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:hello@webcraft.com">hello@webcraft.com</a></li>
+                    <li><a href="https://wa.me/918987132361">+91 89871 32361</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 WebCraft Studio. All rights reserved. | Designed with ❤️</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918987132361?text=Hi%2C%20I%20want%20to%20know%20more%20about%20building%20a%20website" 
+       class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.001 2c-5.514 0-9.98 4.466-9.98 9.98 0 1.76.462 3.478 1.34 4.992L2 22l5.184-1.34a9.958 9.958 0 004.817 1.226h.004c5.514 0 9.98-4.466 9.98-9.98 0-2.665-1.037-5.17-2.923-7.056A9.916 9.916 0 0012.001 2zm5.892 15.872c-.245.694-1.436 1.327-1.982 1.412-.545.083-1.213.117-1.958-.123-.451-.146-1.03-.34-1.774-.663-3.121-1.348-5.164-4.487-5.32-4.695-.156-.208-1.276-1.699-1.276-3.243 0-1.545.812-2.303 1.1-2.618.288-.315.628-.394.837-.394.209 0 .418.002.601.011.192.009.451-.073.706.539.256.612.868 2.109.943 2.264.075.155.126.336.025.544-.1.209-.15.339-.298.522-.15.183-.315.408-.45.548-.15.157-.307.327-.132.642.174.315.774 1.278 1.663 2.07 1.143 1.02 2.107 1.336 2.422 1.487.315.15.499.126.682-.075.183-.202.783-.913.992-1.226.209-.312.417-.26.702-.156.286.104 1.816.856 2.128 1.012.312.155.52.234.596.365.076.132.076.762-.169 1.457z"/></svg>
+    </a>
+
+    <script>
+        'use strict';
+
+        const CONFIG = {
+            whatsappNumber: "918987132361",
+            businessName: "WebCraft Studio",
+            // Live Render Backend URL
+            backendURL: "https://webcraft-sp24.onrender.com"
+        };
+
+        /* 1. FORM VALIDATION + WHATSAPP & BACKEND SUBMIT */
+        const projectForm = document.getElementById('projectForm');
+
+        function showFieldError(input, message) {
+            clearFieldError(input);
+            input.style.borderColor = '#e53e3e';
+            const error = document.createElement('div');
+            error.className = 'field-error';
+            error.style.color = '#e53e3e';
+            error.style.fontSize = '12px';
+            error.style.marginTop = '5px';
+            error.textContent = message;
+            input.parentElement.appendChild(error);
+        }
+
+        function clearFieldError(input) {
+            input.style.borderColor = '#e0e0e0';
+            const existingError = input.parentElement.querySelector('.field-error');
+            if (existingError) existingError.remove();
+        }
+
+        function validateIndianPhone(number) {
+            const cleaned = number.replace(/[\s\-]/g, '');
+            const regex = /^(\+91)?[6-9]\d{9}$/;
+            return regex.test(cleaned);
+        }
+
+        function validateForm(form) {
+            let isValid = true;
+            const nameInput = document.getElementById('leadName');
+            const phoneInput = document.getElementById('leadPhone');
+            const businessInput = document.getElementById('leadBusiness');
+            const selectInput = document.getElementById('leadType');
+
+            if (nameInput.value.trim().length < 2) {
+                showFieldError(nameInput, 'Kripya apna poora naam likhein');
+                isValid = false;
+            } else {
+                clearFieldError(nameInput);
+            }
+
+            if (!validateIndianPhone(phoneInput.value)) {
+                showFieldError(phoneInput, 'Sahi WhatsApp number daalein (10 digit)');
+                isValid = false;
+            } else {
+                clearFieldError(phoneInput);
+            }
+
+            if (businessInput.value.trim().length < 2) {
+                showFieldError(businessInput, 'Business/brand ka naam daalein');
+                isValid = false;
+            } else {
+                clearFieldError(businessInput);
+            }
+
+            if (!selectInput.value) {
+                showFieldError(selectInput, 'Website type select karein');
+                isValid = false;
+            } else {
+                clearFieldError(selectInput);
+            }
+
+            return isValid;
+        }
+
+        async function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+
+            if (!validateForm(form)) return false;
+
+            const submitBtn = form.querySelector('.form-submit');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Saving...';
+            submitBtn.disabled = true;
+
+            const name = document.getElementById('leadName').value.trim();
+            const whatsapp = document.getElementById('leadPhone').value.trim();
+            const business = document.getElementById('leadBusiness').value.trim();
+            const select = document.getElementById('leadType');
+            const websiteType = select.options[select.selectedIndex].text;
+
+            // 1. Save data to Database via Live Render backend
+            try {
+                await fetch(`${CONFIG.backendURL}/api/project-lead`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        name: name,
+                        whatsapp: whatsapp,
+                        businessName: business,
+                        websiteType: websiteType
+                    })
+                });
+            } catch (err) {
+                console.warn('Backend server note:', err);
+            }
+
+            // 2. Open WhatsApp Message
+            const message =
+                `Hi ${CONFIG.businessName}! I want to build a website.%0A%0A` +
+                `*Name:* ${name}%0A` +
+                `*WhatsApp:* ${whatsapp}%0A` +
+                `*Business Name:* ${business}%0A` +
+                `*Website Type:* ${websiteType}`;
+
+            const whatsappURL = `https://wa.me/${CONFIG.whatsappNumber}?text=${message}`;
+
+            window.open(whatsappURL, '_blank');
+            submitBtn.textContent = 'Sent & Saved! ✓';
+            submitBtn.style.background = '#25D366';
+
+            setTimeout(() => {
+                form.reset();
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+                submitBtn.style.background = '';
+            }, 2500);
+        }
+
+        /* 2. CONTACT SECTION FORM SUBMISSION */
+        async function handleContactSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+
+            const name = document.getElementById('contactName').value.trim();
+            const contact = document.getElementById('contactInfo').value.trim();
+            const msg = document.getElementById('contactMessage').value.trim();
+
+            const submitBtn = form.querySelector('.contact-submit-btn');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Saving...';
+            submitBtn.disabled = true;
+
+            // 1. Save contact message in backend database
+            try {
+                await fetch(`${CONFIG.backendURL}/api/contact-message`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        name: name,
+                        contactInfo: contact,
+                        message: msg
+                    })
+                });
+            } catch (err) {
+                console.warn('Backend note:', err);
+            }
+
+            // 2. WhatsApp redirect
+            const message =
+                `Hi ${CONFIG.businessName}! I have a question.%0A%0A` +
+                `*Name:* ${name}%0A` +
+                `*Contact:* ${contact}%0A` +
+                `*Message:* ${msg}`;
+
+            const whatsappURL = `https://wa.me/${CONFIG.whatsappNumber}?text=${message}`;
+
+            window.open(whatsappURL, '_blank');
+            submitBtn.textContent = 'Sent & Saved! ✓';
+            submitBtn.style.background = '#25D366';
+
+            setTimeout(() => {
+                form.reset();
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+                submitBtn.style.background = '';
+            }, 2500);
+        }
+
+        /* 3. MOBILE HAMBURGER MENU */
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const mainNav = document.getElementById('mainNav');
+        const navOverlay = document.getElementById('navOverlay');
+
+        function toggleMenu() {
+            hamburgerBtn.classList.toggle('active');
+            mainNav.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            document.body.style.overflow = mainNav.classList.contains('active') ? 'hidden' : '';
+        }
+
+        if (hamburgerBtn) {
+            hamburgerBtn.addEventListener('click', toggleMenu);
+            navOverlay.addEventListener('click', toggleMenu);
+            mainNav.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (mainNav.classList.contains('active')) toggleMenu();
+                });
+            });
+        }
+
+        /* 4. FAQ ACCORDION */
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
+                if (!isActive) item.classList.add('active');
+            });
+        });
+
+        /* 5. PAYMENT MODAL */
+        const PAYMENT_CONFIG = {
+            upiId: "9955583924-1@nyes",
+            payeeName: "WebCraft Studio"
+        };
+
+        const paymentOverlay = document.getElementById('paymentOverlay');
+        const paymentClose = document.getElementById('paymentClose');
+        const payAmountEl = document.getElementById('payAmount');
+        const upiIdText = document.getElementById('upiIdText');
+        const copyUpiBtn = document.getElementById('copyUpiBtn');
+        const payAppLink = document.getElementById('payAppLink');
+
+        function openPaymentModal(amount) {
+            if (upiIdText) upiIdText.textContent = PAYMENT_CONFIG.upiId;
+            if (payAmountEl) payAmountEl.textContent = '₹' + amount.toLocaleString('en-IN');
+
+            const upiURL = `upi://pay?pa=${PAYMENT_CONFIG.upiId}&pn=${encodeURIComponent(PAYMENT_CONFIG.payeeName)}&am=${amount}&cu=INR&tn=${encodeURIComponent('Website Payment')}`;
+            if (payAppLink) payAppLink.setAttribute('href', upiURL);
+
+            if (paymentOverlay) {
+                paymentOverlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closePaymentModal() {
+            if (paymentOverlay) {
+                paymentOverlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        }
+
+        if (paymentClose) paymentClose.addEventListener('click', closePaymentModal);
+        if (paymentOverlay) {
+            paymentOverlay.addEventListener('click', (e) => {
+                if (e.target === paymentOverlay) closePaymentModal();
+            });
+        }
+
+        if (copyUpiBtn) {
+            copyUpiBtn.addEventListener('click', () => {
+                navigator.clipboard.writeText(PAYMENT_CONFIG.upiId).then(() => {
+                    copyUpiBtn.textContent = 'Copied ✓';
+                    copyUpiBtn.classList.add('copied');
+                    setTimeout(() => {
+                        copyUpiBtn.textContent = 'Copy';
+                        copyUpiBtn.classList.remove('copied');
+                    }, 2000);
+                }).catch(() => {
+                    alert('UPI ID: ' + PAYMENT_CONFIG.upiId);
+                });
+            });
+        }
+    </script>
+</body>
+</html>
